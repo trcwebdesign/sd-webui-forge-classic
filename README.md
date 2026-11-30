@@ -21,8 +21,8 @@ The name "Forge" is inspired by "Minecraft Forge". This project aims to become t
 
 Compared with upstream Neo, this fork includes:
 
-- GGUF improvements, including NVFP4 support, direct parameter loading, additional `IQ2_S` / `IQ3_XXS` quant types, and a fix for Krea `Q4_K_M` models.
-- Improved API logging and support for saving images generated through the API.
+- GGUF loading safeguards for flattened Linear weights, including restoration of their logical and packed-storage shapes, plus dequantization safeguards for Krea norm and modulation parameters.
+- Expanded API request/progress logging and API-generated image saving enabled by default.
 - ERNIE-Image support is retained, including its model files and loading code; this fork does not include the upstream change that removed ERNIE.
 
 > [!Tip]
