@@ -17,6 +17,14 @@ The name "Forge" is inspired by "Minecraft Forge". This project aims to become t
 
 "**Neo**" mainly serves as an continuation for the "`latest`" version of Forge, which was built on [Gradio](https://github.com/gradio-app/gradio) `4.40.0` before lllyasviel became too busy... Additionally, this fork is focused on optimization and usability, with the main goal of being able to run the latest popular models via an easy-to-use GUI.
 
+## Fork-Specific Changes
+
+Compared with upstream Neo, this fork includes:
+
+- GGUF improvements, including NVFP4 support, direct parameter loading, additional `IQ2_S` / `IQ3_XXS` quant types, and a fix for Krea `Q4_K_M` models.
+- Improved API logging and support for saving images generated through the API.
+- ERNIE-Image support is retained, including its model files and loading code; this fork does not include the upstream change that removed ERNIE.
+
 > [!Tip]
 > [How to Install](#installation)
 
