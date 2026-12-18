@@ -25,6 +25,7 @@ class PresetArch(Enum):
     zit = 7  # Z-Image-Turbo
     wan = 8  # Wan2.2
     anima = 9  # Anima
+    ernie = 10  # Ernie-Image
     pid = 11  # PiD
     krea = 12  # Krea2
     qwen21 = 13  # Qwen-Image-2.1

@@ -79,6 +79,14 @@
         "i2i"  : {"sampler": "ER SDE", "scheduler": "Beta", "step": 32, "cfg": 4.0, "width": 0, "height": 0, "batch_size": 1, "shift": 3.0}
     },
     {
+        "name" : "Ernie-Image",
+        "arch" : "ernie",
+        "shift": true,
+        "t2i"  : {"sampler": "Euler", "scheduler": "Simple", "step": 8, "cfg": 1.0, "width": 0, "height": 0, "batch_size": 1, "shift": 3.0},
+        "hr"   : {"sampler": "Use same sampler", "scheduler": "Use same scheduler", "step": 8, "cfg": 1.0, "width": 0, "height": 0, "shift": 3.0},
+        "i2i"  : {"sampler": "Euler", "scheduler": "Simple", "step": 8, "cfg": 1.0, "width": 0, "height": 0, "batch_size": 1, "shift": 3.0}
+    },
+    {
         "name" : "PiD",
         "arch" : "pid",
         "shift": true,
